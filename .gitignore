@@ -1,0 +1,21 @@
+# Build results
+bin/
+obj/
+
+# VS/JetBrains
+.vs/
+.idea/
+
+# User-specific
+*.user
+*.suo
+
+# Logs
+*.log
+
+# Secrets (do not commit)
+secrets.json
+
+# OS files
+.DS_Store
+Thumbs.db
